@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://oslo-man.github.io/volume-shader-extreme-v6/sitemap.xml
